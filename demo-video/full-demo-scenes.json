@@ -1,0 +1,98 @@
+[
+  {
+    "id": "intro",
+    "title": "衣礼华夏",
+    "eyebrow": "汉服文化展示与商城管理系统",
+    "summary": "一个覆盖文化内容、商城交易、交流互动和后台运营的前后端分离项目。",
+    "accent": "#9b3f12",
+    "stats": ["Vue 2 前台", "Spring Boot 后端", "MySQL 演示数据"]
+  },
+  {
+    "id": "architecture",
+    "title": "清晰的前后端架构",
+    "eyebrow": "系统架构",
+    "summary": "前端通过统一 API 代理访问后端，后端使用权限控制、数据访问和上传服务支撑完整业务。",
+    "accent": "#2e7568",
+    "stats": ["API 统一入口", "Sa-Token 权限", "MyBatis-Plus 数据层"]
+  },
+  {
+    "id": "home",
+    "title": "前台首页",
+    "eyebrow": "门户体验",
+    "summary": "首页集中展示文化入口和精选内容，帮助用户快速进入汉服、历史、工艺和活动模块。",
+    "image": "01-home.png",
+    "accent": "#b65324",
+    "stats": ["导航清晰", "内容聚合", "公开访问"]
+  },
+  {
+    "id": "products",
+    "title": "汉服商城",
+    "eyebrow": "商品模块",
+    "summary": "商品列表展示分类、价格、图片和详情入口，为收藏、购物车和订单流程提供基础。",
+    "image": "02-products.png",
+    "accent": "#a04c1b",
+    "stats": ["商品浏览", "分类筛选", "交易入口"]
+  },
+  {
+    "id": "culture",
+    "title": "文化内容",
+    "eyebrow": "历史与工艺",
+    "summary": "历史、名人、制作工艺和活动资讯共同构成文化知识库，不只是一个单纯商城。",
+    "image": "03-history.png",
+    "accent": "#5d6f3c",
+    "stats": ["历史文章", "名人资料", "工艺教程"]
+  },
+  {
+    "id": "activity",
+    "title": "活动与资讯",
+    "eyebrow": "内容运营",
+    "summary": "活动列表和资讯模块支持运营展示，便于维护节庆、雅集、工坊和新闻内容。",
+    "image": "05-activity.png",
+    "accent": "#c08a2c",
+    "stats": ["活动发布", "资讯展示", "内容沉淀"]
+  },
+  {
+    "id": "forum",
+    "title": "交流论坛",
+    "eyebrow": "用户互动",
+    "summary": "论坛和留言板保留社区交流能力，登录用户可以发布主题、评论和参与互动。",
+    "image": "06-forum.png",
+    "accent": "#3d78b4",
+    "stats": ["主题列表", "评论互动", "公开浏览"]
+  },
+  {
+    "id": "login",
+    "title": "登录与角色",
+    "eyebrow": "身份认证",
+    "summary": "系统区分普通用户与管理员，登录后按角色展示用户中心或后台管理入口。",
+    "image": "07-login-success.png",
+    "accent": "#7d4ea6",
+    "stats": ["演示账号", "角色识别", "令牌认证"]
+  },
+  {
+    "id": "dashboard",
+    "title": "后台看板",
+    "eyebrow": "运营管理",
+    "summary": "后台看板汇总用户、商品、订单和活动指标，为管理端提供快速状态感知。",
+    "image": "08-admin-dashboard.png",
+    "accent": "#2e7568",
+    "stats": ["数据统计", "模块入口", "管理视角"]
+  },
+  {
+    "id": "admin-products",
+    "title": "汉服管理",
+    "eyebrow": "后台维护",
+    "summary": "管理员可以维护商品信息、分类、库存、上下架状态，支撑前台商城内容更新。",
+    "image": "09-admin-products.png",
+    "accent": "#9b3f12",
+    "stats": ["查询筛选", "新增编辑", "上下架管理"]
+  },
+  {
+    "id": "outro",
+    "title": "已完成测试与发布准备",
+    "eyebrow": "Release Ready",
+    "summary": "接口 smoke、后端 Maven test、前端生产构建和浏览器截图验证均已通过。",
+    "accent": "#2e7568",
+    "stats": ["Smoke 测试通过", "构建通过", "视频已生成"]
+  }
+]

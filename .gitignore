@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+webapp/node_modules/
+
+# Build outputs
+dist/
+webapp/dist/
+target/
+server/target/
+build/
+out/
+
+# Logs and runtime files
+*.log
+logs/
+*.pid
+*.hprof
+
+# Local environment and secrets
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# IDE and OS metadata
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Test and browser automation scratch
+.playwright-mcp/
+playwright-report/
+test-results/
+coverage/
+
+# Remotion scratch output
+demo-video/out/
+demo-video/.cache/
+demo-video/node_modules/
+docs/video/frames/
+
+# Java and Node caches
+.mvn/timing.properties
+.npm/
+.yarn/
+

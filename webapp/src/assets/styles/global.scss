@@ -1,0 +1,96 @@
+// 全局样式
+:root {
+  --primary-color: #8B4513;
+  --secondary-color: #DEB887;
+  --text-color: #333;
+  --background-color: #F5F5DC;
+  --border-color: #D2691E;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Microsoft YaHei", "SimSun", serif;
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+// 古风按钮样式
+.el-button--primary {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+  
+  &:hover {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+  }
+}
+
+// 古风输入框样式
+.el-input__inner {
+  border-color: var(--border-color);
+  
+  &:focus {
+    border-color: var(--primary-color);
+  }
+}
+
+// 古风卡片样式
+.el-card {
+  background-color: rgba(255, 255, 255, 0.9);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  box-shadow: 0 2px 12px 0 rgba(0, 0, 0, 0.1);
+}
+
+// 古风标题样式
+.page-title {
+  font-size: 24px;
+  color: var(--primary-color);
+  text-align: center;
+  margin-bottom: 30px;
+  position: relative;
+  
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 2px;
+    background-color: var(--primary-color);
+  }
+}
+
+// 古风表单样式
+.el-form-item__label {
+  color: var(--primary-color);
+  font-weight: bold;
+}
+
+// 古风表格样式
+.el-table {
+  th {
+    background-color: var(--secondary-color);
+    color: var(--text-color);
+  }
+  
+  td {
+    color: var(--text-color);
+  }
+}
+
+// 古风分页样式
+.el-pagination {
+  .el-pager li {
+    &.active {
+      background-color: var(--primary-color);
+      color: white;
+    }
+    
+    &:hover {
+      color: var(--primary-color);
+    }
+  }
+} 

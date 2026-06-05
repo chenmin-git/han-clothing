@@ -1,0 +1,69 @@
+server:
+  port: ${SERVER_PORT:8085}
+
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: ${MYSQL_URL:jdbc:mysql://localhost:3306/hanfu?useUnicode=true&characterEncoding=utf-8&serverTimezone=Asia/Shanghai}
+    username: ${MYSQL_USERNAME:root}
+    password: ${MYSQL_PASSWORD:root}
+  
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
+      location: ${java.io.tmpdir}
+
+# 文件上传配置
+hanfu:
+  upload:
+    path: ${user.dir}/server/upload/
+    products: ${hanfu.upload.path}products/
+    history: ${hanfu.upload.path}history/
+    celebrity: ${hanfu.upload.path}celebrity/
+    activity: ${hanfu.upload.path}activity/
+    craft: ${hanfu.upload.path}craft/
+    news: ${hanfu.upload.path}news/
+
+file:
+  upload:
+    path: ${user.dir}/uploads  # 文件上传根目录
+  access:
+    path: /uploads  # 文件访问路径前缀
+
+mybatis-plus:
+  mapper-locations: classpath:mapper/*.xml
+  type-aliases-package: com.hanfu.entity
+  configuration:
+    map-underscore-to-camel-case: true
+  global-config:
+    db-config:
+      logic-delete-field: deleted
+      logic-delete-value: 1
+      logic-not-delete-value: 0
+
+sa-token:
+  # token 名称
+  token-name: satoken
+  # token 有效期
+  timeout: 2592000
+  # token 临时有效期
+  active-timeout: -1
+  # 是否允许同一账号并发登录
+  is-concurrent: true
+  # 在多人登录同一账号时，是否共用一个 token
+  is-share: true
+  # token 风格
+  token-style: uuid
+  # 是否输出操作日志
+  is-log: true
+  # 是否从 cookie 中读取 token
+  is-read-cookie: true
+  # 是否从请求头里读取 token
+  is-read-header: true
+  # 是否从请求参数里读取 token
+  is-read-param: true
+  # 是否打印 Sa-Token 的详细日志
+  is-print: true
+  # 是否在初始化配置时打印版本字符画
+  is-print-banner: true 
